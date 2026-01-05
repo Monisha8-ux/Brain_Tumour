@@ -1,0 +1,6 @@
+model/
+*.h5
+__pycache__/
+*.pyc
+.env
+cnn_model.h5
