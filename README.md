@@ -119,7 +119,7 @@ Always consult qualified medical professionals for clinical diagnosis.
 
 👩‍💻 Developed By
 Monisha Sharma
-Final Year Project – Brain Tumor Detection using Deep Learning
+Project – Brain Tumor Detection using Deep Learning
 
 ⭐ Acknowledgements
 Kaggle MRI Brain Tumor Dataset
@@ -131,12 +131,3 @@ Streamlit Community
 📌 License
 This project is licensed for academic use only.
 
----
-
-If you want, I can also:
-- Write a **resume‑ready project description**
-- Add **screenshots section** to README
-- Create a **professional `requirements.txt`**
-- Improve README for **placements / internships**
-
-Just tell me 😊
